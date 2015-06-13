@@ -1,5 +1,3 @@
-#Fvalidate API
-
 ####fvalidate(options)
 A constructor for this plugin. Attach validation to the submit action of Form or it finds the first submit button and attach validation to it's click event.
 Note: The form must have id attribute set.
@@ -8,8 +6,10 @@ Note: The form must have id attribute set.
 $("#login").Fvalidate();
 ```
 Or you can attach to as many forms as you want.
-```javascript$("#login, form#sidebar-login").Fvalidate({alertErrors:false});
+```javascript
+$("#login, form#sidebar-login").Fvalidate({alertErrors:false});
 ```
+
 
 ####Options
 Property | Default | Description
